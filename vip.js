@@ -1,3 +1,7 @@
 export function esVIP(productos, total){
-    return (productos > 20 && total > 1000)
+    if (productos > 20 && total > 1000){
+        return "*** Eres VIP ***";
+    } else {
+        return "*** Lo siento no eres VIP ***";
+    }
 }
